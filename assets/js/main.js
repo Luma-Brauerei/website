@@ -71,7 +71,7 @@ function renderBeer(index) {
     if (!beerImage) return;
 
     const beer = beers[index];
-    beerImage.style.backgroundImage = `linear-gradient(135deg, rgba(141,255,120,.12), rgba(255,79,163,.12)), url('${beer.image}')`;
+    beerImage.style.backgroundImage = `linear-gradient(135deg, rgba(96,107,53,.14), rgba(181,114,56,.10)), url('${beer.image}')`;
     beerStyle.textContent = window.lumaTranslateDynamic ? window.lumaTranslateDynamic(beer.style) : beer.style;
     beerName.textContent = beer.name;
     beerDescription.textContent = window.lumaTranslateDynamic ? window.lumaTranslateDynamic(beer.description) : beer.description;
